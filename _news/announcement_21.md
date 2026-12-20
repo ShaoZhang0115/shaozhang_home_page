@@ -6,4 +6,4 @@ related_posts: false
 show: true
 ---
 
-Our Paper [When Advice Corrupts Morality: Al-labeled Advice Encourages Less Self-Interestedness than Human-labeled Advice in SocialDilemmas]() is accepted by CHI'27!
+Our Paper [When Advice Corrupts Morality: Al-labeled Advice Encourages Less Self-Interestedness than Human-labeled Advice in Social Dilemmas]() is accepted by CHI'27!
